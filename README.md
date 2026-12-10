@@ -8,7 +8,7 @@ coming, and make it easy to get back in touch.
 
 Bottega is a learning project, built step by step.
 
-**Live demo: [crm-rosario.vercel.app](https://crm-rosario.vercel.app)**. Press "Prova la demo" to get your own sample business, full of customers, visits and appointments, deleted after 24 hours.
+**Live demo: [crm-piccola-attivita.vercel.app](https://crm-piccola-attivita.vercel.app)**. Press "Prova la demo" to get your own sample business, full of customers, visits and appointments, deleted after 24 hours.
 
 ![Overview page with income chart, today's appointments and customers to contact](docs/screenshots/overview.jpg)
 
